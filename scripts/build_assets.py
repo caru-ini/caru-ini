@@ -49,8 +49,8 @@ def main() -> None:
     for full in content.STAR_REPOS:
         write(f"stars-{full.split('/')[1]}.svg", c.star_chip(per_repo[full]))
 
-    for name, title, desc, kind in content.BANDS:
-        write(f"{name}.svg", c.band(title, desc, kind))
+    for name, title, kind in content.BANDS:
+        write(f"{name}.svg", c.band(title, kind))
     for level, title, desc, chips in content.LEVELS:
         write(f"skills-{level}.svg", c.skills_row(level, title, desc, chips))
 

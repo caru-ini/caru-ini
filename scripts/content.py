@@ -38,19 +38,17 @@ AWARDS = {
 # Repos that get a StarChip (stars-<repo>.svg).
 STAR_REPOS = [
     "frourios/magnito",
+    f"{USER}/stack-diagram",
     f"{USER}/discord-bot-template",
     f"{USER}/modal-comfyui",
     f"{USER}/novelai-sdk",
     f"{USER}/next-authjs-template",
 ]
 
-# (file stem, title, description, mark)
+# (file stem, title, mark)
 BANDS = [
-    (
-        "band-projects", "Projects",
-        "Hackathon winners, templates, SDKs and OSS contributions, grouped by who I built them with.", "pentagon",
-    ),
-    ("band-skills", "Skills", "Languages and tools I use at work and on side projects, rated on a three-step scale.", "square"),
+    ("band-projects", "Projects", "pentagon"),
+    ("band-skills", "Skills", "square"),
 ]
 
 # (level, title, description, [(label, icon), ...])

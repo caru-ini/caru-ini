@@ -58,8 +58,10 @@ def star(cx: float, cy: float, r: float, fill: str = INK) -> str:
     return f'<polygon points="{" ".join(pts)}" fill="{fill}"/>'
 
 
-def _is_dark(hex_: str) -> bool:
-    h = hex_.lstrip("#")
+def _is_dark(colour: str) -> bool:
+    if colour == "black":
+        return True
+    h = colour.lstrip("#")
     if len(h) == 3:
         h = "".join(c * 2 for c in h)
     r, g, b = (int(h[i : i + 2], 16) for i in (0, 2, 4))
@@ -69,7 +71,7 @@ def _is_dark(hex_: str) -> bool:
 def _on_ink(inner: str, fg: str) -> str:
     """Swap dark fills for the on-ink foreground; brand colours stay as they are."""
     return re.sub(
-        r'(fill|stroke)(="|:)(#[0-9a-fA-F]{3,6})',
+        r'(fill|stroke)(="|:)(#[0-9a-fA-F]{3,6}|black)',
         lambda m: f"{m.group(1)}{m.group(2)}{fg if _is_dark(m.group(3)) else m.group(3)}",
         inner,
     )

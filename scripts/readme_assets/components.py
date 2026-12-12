@@ -112,13 +112,12 @@ def hero(name: str, role: str, intro: str, stars: int, repos: int, avatar: Path)
     return svg(W, H, body)
 
 
-def band(title: str, desc: str, kind: str) -> str:
-    """Figma "SectionBand": section tint, big tilted mark at the top right, title + one line."""
-    H, pad = 126, 28
+def band(title: str, kind: str) -> str:
+    """Figma "SectionBand" without its description line: section tint, big tilted mark at the top right, title."""
+    pad, title_lh = 28, 40 * 1.05
+    H = pad + title_lh + pad
     body = clipped(W, H, R_PANEL, rrect(0, 0, W, H, R_PANEL, SHAPES[kind][1]) + mark(kind, W - 103, 90, 200, 16))
-    title_lh = 40 * 1.05
     body += text(title, 40, 700, pad - 2, baseline(pad, title_lh, 40, 700))
-    body += text(desc, 14, 400, pad, baseline(pad + title_lh + 6, 14 * 1.6, 14, 400))
     return svg(W, H, body)
 
 
