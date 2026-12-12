@@ -5,6 +5,7 @@
   <a href="https://runa.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-runa-dark.svg"><img src="assets/btn-runa.svg" alt="Runa.dev" height="32"></picture></a>
   <a href="https://caru.moe/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-blog-dark.svg"><img src="assets/btn-blog.svg" alt="Blog" height="32"></picture></a>
   <a href="https://zenn.dev/caru"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-zenn-dark.svg"><img src="assets/btn-zenn.svg" alt="Zenn" height="32"></picture></a>
+  <a href="https://github.com/sponsors/caru-ini"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sponsor-dark.svg"><img src="assets/btn-sponsor.svg" alt="Sponsor" height="32"></picture></a>
 </p>
 
 <a href="https://caru.moe/projects"><img src="assets/band-projects.svg" alt="Projects — Hackathon winners, templates, SDKs and OSS contributions, grouped by who I built them with." width="100%"></a>

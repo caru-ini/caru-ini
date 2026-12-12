@@ -18,6 +18,7 @@ BUTTONS = [
     ("btn-runa", "Runa.dev", "runa", False),
     ("btn-blog", "Blog", "icon-filetext", False),
     ("btn-zenn", "Zenn", "zenn", False),
+    ("btn-sponsor", "Sponsor", "icon-heart", False),
 ]
 
 # (file stem, label, icon)
